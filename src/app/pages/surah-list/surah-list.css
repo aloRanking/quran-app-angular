@@ -1,0 +1,13 @@
+.container { padding: 1rem; }
+    ul { list-style: none; padding: 0; }
+    .surah-item {
+      padding: .75rem;
+      margin: .5rem 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .surah-item:hover {
+      background: #f0f0f0;
+    }

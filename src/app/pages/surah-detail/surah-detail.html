@@ -1,0 +1,17 @@
+<div class="container">
+      <button (click)="goBack()">⬅ Back</button>
+      <div *ngIf="isLoading">Loading...</div>
+
+      <div *ngIf="!isLoading && surah">
+        <h2>{{ surah.englishName }} - {{ surah.name }}</h2>
+        <p>{{ surah.englishNameTranslation }}</p>
+
+        <div *ngFor="let ayah of surah.ayahs" class="ayah">
+             <small>{{ ayah.numberInSurah }}</small>
+  <p class="arabic">{{ ayah.arabic }}</p>
+  <p class="transliteration"><i>{{ ayah.transliteration }}</i></p>
+  <p class="translation">{{ ayah.translation }}</p>
+ 
+</div>
+      </div>
+    </div>

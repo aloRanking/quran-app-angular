@@ -1,0 +1,6 @@
+.container { padding: 1rem; }
+    .ayah { margin: 1rem 0; border-bottom: 1px solid #eee; }
+    .arabic { direction: rtl; text-align: right; font-size: 1.5rem; }
+.transliteration { color: #666; font-style: italic; margin: 0.25rem 0; }
+.translation { color: #222; margin-bottom: 1rem; }
+  

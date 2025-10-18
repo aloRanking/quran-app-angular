@@ -1,0 +1,15 @@
+<div class="container">
+      <h2>All Surahs</h2>
+
+      <div *ngIf="isLoading">Loading...</div>
+      <ul *ngIf="!isLoading">
+        <li
+          *ngFor="let surah of surahs"
+          (click)="openSurah(surah.number)"
+          class="surah-item"
+        >
+          {{ surah.number }}. {{ surah.englishName }} ({{ surah.name }})
+        </li>
+      </ul>
+    </div>
+
